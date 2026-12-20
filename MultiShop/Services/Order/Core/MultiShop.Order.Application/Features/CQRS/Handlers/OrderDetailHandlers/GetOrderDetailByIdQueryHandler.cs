@@ -5,11 +5,11 @@ using MultiShop.Order.Domain.Entities;
 
 namespace MultiShop.Order.Application.Features.CQRS.Handlers.OrderDetailHandlers
 {
-    public class GetOrderByIdQueryHandler
+    public class GetOrderDetailByIdQueryHandler
     {
         private readonly IRepository<OrderDetail> _repository;
 
-        public GetOrderByIdQueryHandler(IRepository<OrderDetail> repository)
+        public GetOrderDetailByIdQueryHandler(IRepository<OrderDetail> repository)
         {
             _repository = repository;
         }

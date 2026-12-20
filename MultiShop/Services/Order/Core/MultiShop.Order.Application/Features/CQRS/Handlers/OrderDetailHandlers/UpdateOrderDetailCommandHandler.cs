@@ -1,9 +1,6 @@
 ﻿using MultiShop.Order.Application.Features.CQRS.Commands.OrderDetailCommands;
 using MultiShop.Order.Application.Interfaces;
 using MultiShop.Order.Domain.Entities;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace MultiShop.Order.Application.Features.CQRS.Handlers.OrderDetailHandlers
 {
@@ -26,6 +23,7 @@ namespace MultiShop.Order.Application.Features.CQRS.Handlers.OrderDetailHandlers
             value.ProductAmount = command.ProductAmount;
             value.ProductTotalPrice = command.ProductTotalPrice;
             value.OrderingId = command.OrderingId;
+            await _repository.UpdateAsync(value);
         }
     }
 }
