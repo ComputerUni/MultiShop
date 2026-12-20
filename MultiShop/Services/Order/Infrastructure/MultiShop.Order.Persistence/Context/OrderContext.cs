@@ -6,13 +6,8 @@ using System.Text;
 
 namespace MultiShop.Order.Persistence.Context
 {
-    public class OrderContext : DbContext
+    public class OrderContext(DbContextOptions options) : DbContext(options)
     {
-        protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
-        {
-            optionsBuilder.UseSqlServer("Server=.\\SQLEXPRESS;Initial Catalog=MultiShopOrderDb;Integrated Security=True;TrustServerCertificate=True");
-        }
-
         public DbSet<Address> Addresses { get; set; }
         public DbSet<OrderDetail> OrderDetails { get; set; }
         public DbSet<Ordering> Orderings { get; set; }

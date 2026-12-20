@@ -47,3 +47,16 @@ C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Catalog\MultiShop.Catalog\o
 C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Catalog\MultiShop.Catalog\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
 C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Catalog\MultiShop.Catalog\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Catalog\MultiShop.Catalog\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Catalog\MultiShop.Catalog\bin\Debug\net10.0\MultiShop.Catalog.staticwebassets.runtime.json
+C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Catalog\MultiShop.Catalog\bin\Debug\net10.0\MultiShop.Catalog.runtimeconfig.dev.json
+C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Catalog\MultiShop.Catalog\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Catalog\MultiShop.Catalog\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Catalog\MultiShop.Catalog\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Catalog\MultiShop.Catalog\obj\Debug\net10.0\HotReload\browser-tools-key.public.json
+C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Catalog\MultiShop.Catalog\obj\Debug\net10.0\HotReload\browser-tools-key.private.json
+C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Catalog\MultiShop.Catalog\obj\Debug\net10.0\jsmodules\jsmodules.build.manifest.json
+C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Catalog\MultiShop.Catalog\obj\Debug\net10.0\scopedcss\scopedcss.cache
+C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Catalog\MultiShop.Catalog\obj\Debug\net10.0\compressed\oo8at16axu-{0}-rjdcloqhyr-rjdcloqhyr.gz
+C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Catalog\MultiShop.Catalog\obj\Debug\net10.0\compressed\pbap7ftk3u-{0}-mhbb987mv5-mhbb987mv5.gz
+C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Catalog\MultiShop.Catalog\obj\Debug\net10.0\compressed\u6cazwc7ni-{0}-j1ysqm8v3j-j1ysqm8v3j.gz
+C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Catalog\MultiShop.Catalog\obj\Debug\net10.0\compressed\xofjjcm1e3-{0}-s4lgjzma9z-s4lgjzma9z.gz
