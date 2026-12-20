@@ -169,3 +169,16 @@ C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Discount\MultiShop.Discount
 C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Discount\MultiShop.Discount\obj\Debug\net10.0\MultiShop.Discount.pdb
 C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Discount\MultiShop.Discount\obj\Debug\net10.0\MultiShop.Discount.genruntimeconfig.cache
 C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Discount\MultiShop.Discount\obj\Debug\net10.0\ref\MultiShop.Discount.dll
+C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Discount\MultiShop.Discount\bin\Debug\net10.0\MultiShop.Discount.staticwebassets.runtime.json
+C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Discount\MultiShop.Discount\bin\Debug\net10.0\MultiShop.Discount.runtimeconfig.dev.json
+C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Discount\MultiShop.Discount\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Discount\MultiShop.Discount\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Discount\MultiShop.Discount\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Discount\MultiShop.Discount\obj\Debug\net10.0\HotReload\browser-tools-key.public.json
+C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Discount\MultiShop.Discount\obj\Debug\net10.0\HotReload\browser-tools-key.private.json
+C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Discount\MultiShop.Discount\obj\Debug\net10.0\jsmodules\jsmodules.build.manifest.json
+C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Discount\MultiShop.Discount\obj\Debug\net10.0\scopedcss\scopedcss.cache
+C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Discount\MultiShop.Discount\obj\Debug\net10.0\compressed\0cviqm1e3c-{0}-rjdcloqhyr-rjdcloqhyr.gz
+C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Discount\MultiShop.Discount\obj\Debug\net10.0\compressed\ugtsofp7lu-{0}-f2ogftrtkk-f2ogftrtkk.gz
+C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Discount\MultiShop.Discount\obj\Debug\net10.0\compressed\me7lqxp6xc-{0}-j1ysqm8v3j-j1ysqm8v3j.gz
+C:\Users\BURHAN\Desktop\MultiShop\MultiShop\Services\Discount\MultiShop.Discount\obj\Debug\net10.0\compressed\c7oa1ki1p2-{0}-s4lgjzma9z-s4lgjzma9z.gz
