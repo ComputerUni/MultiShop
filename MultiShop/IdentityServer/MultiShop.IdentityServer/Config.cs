@@ -17,7 +17,9 @@ namespace MultiShop.IdentityServer
 
           new ApiResource("ResourceDiscount"){Scopes = {"DiscountFullPermission"}},
 
-          new ApiResource("ResourceOrder"){Scopes = {"OrderFullPermission"}}
+          new ApiResource("ResourceOrder"){Scopes = {"OrderFullPermission"}},
+
+          new ApiResource(IdentityServerConstants.LocalApi.ScopeName)
 
         };
 
@@ -35,7 +37,8 @@ namespace MultiShop.IdentityServer
             new ApiScope("CatalogFullPermission", "Full authority for catalog operations."),
             new ApiScope("CatalogReadPermission", "Reading authority for catalog operations"),
             new ApiScope("DiscountFullPermission", "Full authority for discount operations"),
-            new ApiScope("OrderFullPermission", "Full authority for order operations")
+            new ApiScope("OrderFullPermission", "Full authority for order operations"),
+            new ApiScope(IdentityServerConstants.LocalApi.ScopeName)
         };
 
         public static IEnumerable<Client> Clients(IConfiguration configuration) => new Client[]
@@ -47,7 +50,7 @@ namespace MultiShop.IdentityServer
                 ClientName = "Multi Shop Visitor User",
                 AllowedGrantTypes = GrantTypes.ClientCredentials,
                 ClientSecrets = {new Secret(configuration["IdentityClients:VisitorSecret"]!.Sha256())},
-                AllowedScopes = { "CatalogReadPermission" }
+                AllowedScopes = { "DiscountFullPermission" }
             },
 
             //Manager
