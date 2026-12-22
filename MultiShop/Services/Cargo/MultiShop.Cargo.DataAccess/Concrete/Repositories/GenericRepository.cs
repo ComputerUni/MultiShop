@@ -2,7 +2,7 @@
 using MultiShop.Cargo.DataAccess.Abstract;
 using MultiShop.Cargo.Entity.Abstract;
 
-namespace MultiShop.Cargo.DataAccess.Concrete;
+namespace MultiShop.Cargo.DataAccess.Concrete.Repositories;
 
 public class GenericRepository<TEntity>(CargoContext _context) : IRepository<TEntity> where TEntity : BaseEntity
 {

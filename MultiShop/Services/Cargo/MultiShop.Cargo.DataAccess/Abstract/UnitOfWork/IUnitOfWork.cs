@@ -1,4 +1,4 @@
-﻿namespace MultiShop.Cargo.DataAccess.Abstract;
+﻿namespace MultiShop.Cargo.DataAccess.Abstract.UnitOfWork;
 
 public interface IUnitOfWork
 {

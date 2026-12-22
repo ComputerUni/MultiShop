@@ -1,6 +1,6 @@
-﻿using MultiShop.Cargo.DataAccess.Abstract;
+﻿using MultiShop.Cargo.DataAccess.Abstract.UnitOfWork;
 
-namespace MultiShop.Cargo.DataAccess.Concrete;
+namespace MultiShop.Cargo.DataAccess.Concrete.UnitOfWork;
 
 public class UnitOfWork(CargoContext _context) : IUnitOfWork
 {
