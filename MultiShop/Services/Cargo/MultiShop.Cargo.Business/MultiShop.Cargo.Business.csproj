@@ -8,10 +8,10 @@
 
   <ItemGroup>
     <ProjectReference Include="..\MultiShop.Cargo.DataAccess\MultiShop.Cargo.DataAccess.csproj" />
+    <ProjectReference Include="..\MultiShop.Cargo.Dto\MultiShop.Cargo.Dto.csproj" />
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Mappings\" />
     <Folder Include="Validations\" />
   </ItemGroup>
 
